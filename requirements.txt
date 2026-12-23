@@ -6,7 +6,7 @@ flet==1.1.2
 flet-desktop==1.1.2
 h11==0.16.0
 httpcore==1.0.9
-httpcore2==2.16.0
+httpcore2==2.18.1
 httpx==0.28.1
 httpx2==2.16.0
 idna==3.20
